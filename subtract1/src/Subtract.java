@@ -3,7 +3,7 @@
 public class Subtract {
     public static void main(String[] args) {
 
-        int a=70, b=10;
+        int a=70, b=50;
         System.out.println(a-b);
     }
 }
